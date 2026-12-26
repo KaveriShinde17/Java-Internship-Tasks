@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="script.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage Student Records</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" required>
+
+                <label for="studentAge">Age:</label>
+                <input type="number" id="studentAge" required>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Student Records</h2>
+
+            <input type="text" id="searchInput"
+                   placeholder="Search student by name">
+
+            <div id="studentList"></div>
+        </section>
+        <section>
+    <h2>API Student Records</h2>
+
+    <button type="button" id="loadApiBtn">
+        Load API Students
+    </button>
+
+    <div id="apiStudentList"></div>
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
