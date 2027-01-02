@@ -34,6 +34,11 @@ Daily Tasks
 - Day 6 – HTML Fundamentals
 - Day 7 – CSS Fundamentals
 - Day 8 – JavaScript Fundamentals
+- Day 9 – Advanced JavaScript
+- Day 10 – React.js Introduction
+- Day 11 – React Components, State & Forms
+- Day 12 – React Router
+- Day 13 – Database Fundamentals
 
 Author
 
