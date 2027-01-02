@@ -1,12 +1,12 @@
-Java-Internship-Tasks
+**Java-Internship-Tasks**
 
-Java Internship Daily Tasks
+**Java Internship Daily Tasks**
 
-About
+**About**
 
 This repository contains my daily tasks and practical work completed during my Java Full Stack Developer Internship.
 
-Day 5 – Git & GitHub Tasks
+**Day 5 – Git & GitHub Tasks**
 
 - Created a GitHub account.
 - Created a repository named Java-Internship-Tasks.
@@ -14,7 +14,7 @@ Day 5 – Git & GitHub Tasks
 - Created this README file to explain the repository.
 - Practiced basic Git commands.
 
-Git Commands Practiced
+**Git Commands Practiced**
 
 - "git init"
 - "git add ."
@@ -24,7 +24,7 @@ Git Commands Practiced
 - "git clone"
 - "git status"
 
-Daily Tasks
+**Daily Tasks**
 
 - Day 1 – Introduction to Full Stack Development
 - Day 2 – Java Programming Fundamentals
@@ -40,6 +40,6 @@ Daily Tasks
 - Day 12 – React Router
 - Day 13 – Database Fundamentals
 
-Author
+**Author**
 
 Kaveri Shinde
